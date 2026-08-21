@@ -121,11 +121,6 @@ copy of the repository.
 
 ## Known issues
 
-- **SIFI model fits need re-running.** In the current fits the multi-start
-  diagnostic reports a median of 1 of 5 restarts reaching the optimum, and
-  `p_common` sits at its upper bound in a substantial fraction of fits. The
-  parameter estimates in `results/exp3/Exp3_modelling_parameter_tests.csv`
-  should not be interpreted until this is resolved.
 - **Absolute paths** are hard-coded at the top of the MATLAB scripts.
 - **No untrained control group**, so pre/post changes cannot be separated from
   practice effects or regression to the mean.
