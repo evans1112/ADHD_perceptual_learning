@@ -10,15 +10,7 @@ Causal Inference (BCI) model.
 > restarts (see *Known issues* below). Treat parameter-level numbers in this
 > repository as provisional.
 
----
 
-## Experiments
-
-| | Task | Manipulation | n (ADHD / TD) |
-|---|---|---|---|
-| **Exp 1** | Sound-induced flash illusion (SIFI) | fixed SOA | 28 / 28 |
-| **Exp 2** | SIFI | SOA varied (±50 … ±300 ms) | 30 / 30 |
-| **Exp 3** | SIFI + SJ + TOJ, pre/post | multi-day SJ training | 23 / 27 |
 
 ---
 
